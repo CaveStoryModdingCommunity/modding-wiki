@@ -6,7 +6,7 @@
     There's really no reason to use any other editor for modding."* - GirakaCHEEZER
     
 
-**Booster's Lab** is a Java-based cross-platform Cave Story editor created by **Noxid**. Currently, it is the most recommended editor due to its stability, range of features and multi-engine compatibility.
+**Booster's Lab** is a Java-based Cave Story editor created by **Noxid**. It used to be considered the best Cave Story editor for years until later on where other editors popped up like Sky Dragon and Dog Studio.
 
 ![The 'main menu' screen as seen when first starting Booster's Lab. No project is loaded.](img/editors/bl-assets/BL_menu.png)
 
