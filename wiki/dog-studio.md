@@ -21,4 +21,4 @@
 
 [Download](https://github.com/SamanthaKcles/dog-studio/releases/latest)
 
-[Comparison to other editors.](/wiki/cavestory-editors)
+[Comparison to other editors.](cavestory-editors.md)
