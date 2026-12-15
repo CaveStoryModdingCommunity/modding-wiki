@@ -10,7 +10,7 @@ This is a guide on how to upload mods to the Steam Workshop for Cave Story+ (202
 First, you should already have a mod ready to upload by this point.
 Make sure Cave Story+ is up to date and launch the "Play Workshop Uploader" option.
 
-|
+
 
 <img width="257" height="223" alt="steamlaunch-options" src="/wiki/img/tutorials//workshop/steamlaunch-options.png" />
 
