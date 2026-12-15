@@ -21,4 +21,4 @@
 
 [Download](https://github.com/MrRagtime/miserys-magica/releases/latest)
 
-[Comparison to other editors.](/wiki/cavestory-editors)
+[Comparison to other editors.](cavestory-editors.md)
