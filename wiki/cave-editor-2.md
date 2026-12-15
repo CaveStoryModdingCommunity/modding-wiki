@@ -21,4 +21,4 @@
 
 [Download](https://cavestorymultiplayer.com/modding)
 
-[Comparison to other editors.](cavestory-editors)
+[Comparison to other editors.](cavestory-editors.md)
