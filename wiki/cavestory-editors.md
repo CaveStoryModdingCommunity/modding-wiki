@@ -8,12 +8,14 @@ A Cave Story "Editor" is a tool that typically allows the user to add and edit m
 
 ## Current
 
-[Booster's Lab](boosters-lab)
+[Dog Studio](dog-studio)
 
 [Cave Editor](cave-editor)
 
 
 ## In Development
+
+[Misery's Magica](miserys-magica)
 
 [The King's Table](the-kings-table)
 
@@ -21,6 +23,8 @@ A Cave Story "Editor" is a tool that typically allows the user to add and edit m
 
 
 ## Legacy
+
+[Booster's Lab](boosters-lab)
 
 [Sue's Workshop](sues-workshop)
 
