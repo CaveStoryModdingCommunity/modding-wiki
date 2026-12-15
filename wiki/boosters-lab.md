@@ -27,7 +27,7 @@
 
 [Forum Thread Link](https://www.cavestory.one/forums/threads/boosters-lab-its-pretty-good-now.3865/)
 
-[Comparison to other editors.](/wiki/cavestory-editors.md)
+[Comparison to other editors.](/wiki/cavestory-editors)
 
 ## Trivia
 
