@@ -79,7 +79,7 @@ When you subscribe to your addon [+], the mod will automatically be applied to t
 
 ### Conclusion
 Congratulations!! You just have uploaded your mod to the Steam Workshop.
-If you have questions or anything, please let me know. My DMs are open at @mrragtime on Discord and you can find the CSMC discord [here](/README.md).
+If you have questions or anything, please let me know. My DMs are open at @mrragtime on Discord and you can find the CSMC discord [here](/README).
 
 #### Help:
-[Helpful Links:](/README.md)
+[Helpful Links:](/README)
