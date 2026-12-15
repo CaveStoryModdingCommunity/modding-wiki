@@ -7,4 +7,4 @@
 
 [Download](https://github.com/SamanthaKcles/dog-studio/releases/latest)
 
-[Comparison to other editors.](boosters-lab.md)
+[Comparison to other editors.](cavestory-editors.md)
