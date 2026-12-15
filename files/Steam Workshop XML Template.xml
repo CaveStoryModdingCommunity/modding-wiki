@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<metadata>
+    <name>MODNAME</name>
+    <directory>isnt_used</directory>
+    <id>0</id>
+    <description>TEST</description>
+    <version>1.0</version>
+    <visibility>Private</visibility>
+    <tag id="Insert-Tag"/>
+</metadata>
