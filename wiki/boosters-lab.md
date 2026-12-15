@@ -1,6 +1,19 @@
 
 # Booster's Lab	
 
+<fieldset>
+  <legend>Booster's Lab:</legend>
+  <img src="/wiki/img/editors/bl-assets/BL_icon.png">
+  <table>
+    <tbody>
+      <tr><td>Creator(s):</td><td>Noxid</td></tr>
+      <tr><td>Year:</td><td>2012</td></tr>
+      <tr><td>Platform:</td><td>Windows</td></tr>
+      <tr><td>Status:</td><td><p style="color:#B00000;">Discontinued</p></td></tr>
+      <tr><td>Info:</td><td><a href="https://forum.cavestory.one/threads/boosters-lab-its-pretty-good-now.3865/">Original Forum Thread</a></td></tr>
+    </tbody>
+  </table>
+</fieldset>
 
  > *"I'm pretty sure that, with this ... release [4.2.0], Booster's Lab is the definitive Cave Story editor now.
     There's really no reason to use any other editor for modding."* - GirakaCHEEZER
